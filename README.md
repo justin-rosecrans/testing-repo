@@ -35,6 +35,9 @@ Playwright starts the development server automatically; no separate server is
 needed. Tests are in `tests/e2e` and `tests/accessibility`; Vitest tests live
 alongside the source in `src`.
 
+The `src/components` directory contains ten fake UI components with one unit
+test each. They are standalone examples and are not mounted on the homepage.
+
 ### Evinced setup
 
 The Evinced Playwright SDK is private and is not required for normal setup or
