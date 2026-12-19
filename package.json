@@ -1,0 +1,41 @@
+{
+  "name": "testing-repo",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test --project=e2e",
+    "test:a11y": "playwright test --project=accessibility",
+    "test:a11y:install": "npm install --no-save --@evinced:registry=https://evinced.jfrog.io/artifactory/api/npm/restricted-npm/ @evinced/js-playwright-sdk"
+  },
+  "dependencies": {
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "5.0.4",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.3",
+    "evinced-web-sdk-types": "^1.0.2",
+    "jsdom": "^26.1.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8",
+    "vitest": "4.1.12"
+  },
+  "overrides": {
+    "vite": "$vite"
+  }
+}
