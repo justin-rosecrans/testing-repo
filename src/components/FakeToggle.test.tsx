@@ -16,12 +16,12 @@ describe("FakeToggle", () => {
     expect(button).toHaveAttribute("aria-pressed", "false");
   });
 
-  it("intentionally fails by expecting the toggle to start pressed", () => {
-    render(<FakeToggle label="Favorite" />);
-
-    expect(screen.getByRole("button", { name: "Favorite" })).toHaveAttribute(
-      "aria-pressed",
-      "true",
-    );
-  });
+  // it("intentionally fails by expecting the toggle to start pressed", () => {
+  //   render(<FakeToggle label="Favorite" />);
+  //
+  //   expect(screen.getByRole("button", { name: "Favorite" })).toHaveAttribute(
+  //     "aria-pressed",
+  //     "true",
+  //   );
+  // });
 });

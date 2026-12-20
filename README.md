@@ -39,9 +39,9 @@ alongside the source in `src`.
 The `src/components` directory contains twelve standalone fake UI components
 that are not mounted on the homepage. Ten have unit tests; `FakeProgress` and
 `FakeTextInput` intentionally have no tests and are reported with zero coverage.
-Two tests intentionally fail: `FakeCounter` expects an initial value of one
-instead of zero, and `FakeToggle` expects to start pressed instead of unpressed.
-The other eleven tests pass.
+Two intentionally failing tests are commented out: `FakeCounter` expects an
+initial value of one instead of zero, and `FakeToggle` expects to start pressed
+instead of unpressed. The other eleven tests pass.
 
 ### Evinced setup
 
