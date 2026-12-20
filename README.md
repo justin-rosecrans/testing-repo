@@ -23,6 +23,7 @@ Open <http://localhost:3000>. The homepage is a minimal starting point.
 | Command | Description |
 | --- | --- |
 | `npm test` | Run Vitest unit tests once |
+| `npx vitest run --coverage` | Run Vitest and report code coverage |
 | `npm run test:watch` | Run Vitest in watch mode |
 | `npx playwright install chromium` | Install Chromium for Playwright (first run) |
 | `npm run test:e2e` | Run Playwright end-to-end tests |
@@ -35,8 +36,10 @@ Playwright starts the development server automatically; no separate server is
 needed. Tests are in `tests/e2e` and `tests/accessibility`; Vitest tests live
 alongside the source in `src`.
 
-The `src/components` directory contains ten fake UI components with one unit
-test each. They are standalone examples and are not mounted on the homepage.
+The `src/components` directory contains twelve standalone fake UI components
+that are not mounted on the homepage. Ten have one unit test each; `FakeProgress`
+and `FakeTextInput` intentionally have no tests and are reported with zero
+coverage.
 
 ### Evinced setup
 

@@ -8,5 +8,8 @@ export default defineConfig({
     globals: false,
     setupFiles: ["./vitest.setup.ts"],
     include: ["src/**/*.test.{ts,tsx}"],
+    coverage: {
+      include: ["src/app/page.tsx", "src/components/**/*.tsx"],
+    },
   },
 });
